@@ -1,1 +1,163 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>JONITA | TECHSPACE</title>
+<meta name="description" content="JONITA TECHSPACE - Actualités, technologie, science et innovation.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f8fc;color:#172b4d;line-height:1.6}
+header{background:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;border-bottom:1px solid #e5edf5}
+.logo{font-size:21px;font-weight:bold;color:#0879c9}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#263b58;text-decoration:none;font-size:14px;font-weight:bold}
+nav a:hover{color:#0879c9}
+.hero{background:white;padding:75px 7%;min-height:280px;display:flex;align-items:center}
+.hero-content{max-width:850px}
+.hero-label{color:#0879c9;font-size:12px;font-weight:bold;letter-spacing:2px}
+.hero h1{font-size:clamp(32px,6vw,52px);margin:18px 0;color:#10294c}
+.hero h1 span{color:#0879c9}
+.hero p{font-size:19px;color:#64748b}
+.hero-button{display:inline-block;margin-top:22px;padding:12px 20px;background:#0879c9;color:white;text-decoration:none;border-radius:7px;font-weight:bold}
+main{padding:45px 7%;max-width:1250px;margin:auto}
+.section-title{font-size:25px;margin-bottom:20px}
+.search-box{display:flex;gap:10px;margin-bottom:30px}
+.search-box input{width:100%;padding:14px;border:1px solid #d7e1ec;border-radius:8px;font-size:15px}
+.categories{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:35px}
+.categories button{border:1px solid #cbd8e6;background:white;padding:10px 17px;border-radius:20px;cursor:pointer;color:#263b58}
+.categories button.active,.categories button:hover{background:#0879c9;color:white;border-color:#0879c9}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.news-card{background:white;border:1px solid #e4ebf3;border-radius:12px;padding:22px;min-height:160px}
+.news-card small{color:#0879c9;font-weight:bold}
+.news-card h3{margin:12px 0;font-size:19px}
+.news-card p{color:#64748b;font-size:14px}
+.news-card a{display:inline-block;margin-top:12px;color:#0879c9;text-decoration:none;font-weight:bold}
+.empty{color:#64748b;padding:20px}
+.about{margin-top:55px;background:white;border-radius:12px;padding:30px}
+.about p{color:#64748b;margin-top:10px}
+footer{margin-top:50px;background:#10294c;color:white;text-align:center;padding:30px 7%}
+footer a{color:#c8e5ff;text-decoration:none;margin:0 8px}
+footer p{margin-top:12px;font-size:13px;color:#d5e2f0}
+@media(max-width:600px){
+header{align-items:flex-start}
+nav{gap:12px}
+.hero{padding:55px 7%}
+main{padding:35px 5%}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">JONITA | TECHSPACE</div>
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#news">Actualités</a>
+    <a href="#categories">Domaines</a>
+    <a href="#about">À propos</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-label">TECHNOLOGY • SCIENCE • INNOVATION</span>
+    <h1>JONITA <span>| TECHSPACE</span></h1>
+    <p>Your Digital Universe — Actualités et innovations technologiques.</p>
+    <a href="#news" class="hero-button">Explorer les actualités</a>
+  </div>
+</section>
+
+<main>
+  <section id="news">
+    <h2 class="section-title">Dernières actualités</h2>
+    <div class="search-box">
+      <input id="search" type="search" placeholder="Rechercher une actualité...">
+    </div>
+
+    <div class="categories" id="categories">
+      <button class="active" data-category="Tous">Tous</button>
+      <button data-category="Technologie">Technologie</button>
+      <button data-category="Science">Science</button>
+      <button data-category="Innovation">Innovation</button>
+    </div>
+
+    <div class="news-grid" id="newsGrid">
+      <article class="news-card" data-category="Technologie">
+        <small>TECHNOLOGIE</small>
+        <h3>L'évolution de l'intelligence artificielle</h3>
+        <p>Découvrez comment l'intelligence artificielle transforme le monde numérique.</p>
+        <a href="https://www.technologyreview.com/" target="_blank" rel="noopener">Lire plus →</a>
+      </article>
+
+      <article class="news-card" data-category="Science">
+        <small>SCIENCE</small>
+        <h3>Les nouvelles découvertes scientifiques</h3>
+        <p>Suivez les recherches et découvertes qui façonnent notre avenir.</p>
+        <a href="https://www.sciencenews.org/" target="_blank" rel="noopener">Lire plus →</a>
+      </article>
+
+      <article class="news-card" data-category="Innovation">
+        <small>INNOVATION</small>
+        <h3>Les technologies du futur</h3>
+        <p>Explorez les innovations qui changent notre quotidien.</p>
+        <a href="https://www.wired.com/" target="_blank" rel="noopener">Lire plus →</a>
+      </article>
+    </div>
+    <p class="empty" id="empty" hidden>Aucun résultat trouvé.</p>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">À propos de JONITA | TECHSPACE</h2>
+    <p>JONITA TECHSPACE est un espace consacré à la technologie, à la science et à l'innovation. Notre objectif est de rendre les actualités numériques accessibles à tous.</p>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <a href="#home">Accueil</a>
+    <a href="#about">À propos</a>
+    <a href="https://wa.me/261386723115" target="_blank" rel="noopener">Contact WhatsApp</a>
+  </div>
+  <p>© 2026 JONITA | TECHSPACE. Tous droits réservés.</p>
+</footer>
+
+<script>
+const search = document.getElementById("search");
+const cards = [...document.querySelectorAll(".news-card")];
+const buttons = [...document.querySelectorAll(".categories button")];
+const empty = document.getElementById("empty");
+let category = "Tous";
+
+function filterNews(){
+  const query = search.value.toLowerCase().trim();
+  let count = 0;
+
+  cards.forEach(card => {
+    const matchesText = card.innerText.toLowerCase().includes(query);
+    const matchesCategory = category === "Tous" || card.dataset.category === category;
+    const visible = matchesText && matchesCategory;
+    card.hidden = !visible;
+    if(visible) count++;
+  });
+
+  empty.hidden = count !== 0;
+}
+
+buttons.forEach(button => {
+  button.addEventListener("click", () => {
+    category = button.dataset.category;
+    buttons.forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+    filterNews();
+  });
+});
+
+search.addEventListener("input", filterNews);
+</script>
+</body>
+                                                    </html>
+                                                    
